@@ -51,14 +51,14 @@
 * the 'search engine fallacy'
     + interacting with AI the same as with a search engine
 * the 'one-shot' expectation
-    + expectigng a perfect response from the very first prompt
-* the 'magic wand  illusion'
+    + expecting a perfect response from the very first prompt
+* the 'magic wand illusion'
     + expecting AI to read your mind beyond what you explicitly tell it
 
 ## characteristics of a good prompt 
 
 * define a clear objective
-* provide relevant centext
+* provide relevant context
 * state specific expectations
 * remove unnecessary ambiguity
 * include appropriate details
@@ -115,6 +115,13 @@ starting a new thread or prompt is not always the best strategy if it's not goin
 * restate goals when needed
 
 ## build a prompt library
+
+
+## agentic AI
+
+Where Conversational Generative AI Falls Short
+
+* can't initiate work on it's own
 
 
 
